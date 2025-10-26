@@ -1,0 +1,5 @@
+{
+  "name": "Controle de Membros da Igreja",
+  "description": "Um aplicativo web completo para gerenciamento de membros de igreja e controle de frequência, com um painel de controle visual para estatísticas e alertas importantes.",
+  "requestFramePermissions": []
+}
